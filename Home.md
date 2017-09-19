@@ -1,5 +1,5 @@
 Bienvenido a la Wiki del Proyecto
 
 
- - [Plantilla SRS](../SRS)
- - [Plantilla Casos de Uso](../Caso-de-uso)
+ - [Plantilla SRS](plantilla-srs)
+ - [Plantilla Casos de Uso](plantilla-casos-de-uso)
