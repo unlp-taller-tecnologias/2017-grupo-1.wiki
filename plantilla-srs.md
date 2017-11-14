@@ -5,7 +5,9 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 **Proyecto: NOMBRE+DEL+PROYECTO**
 
 # 1. Introducción
-> En esta sección se encuentra el texto introductorio sobre el documento de especificación de requisitos de software
+Este documento es una Especificación de Requerimientos Software (ERS) del
+“Sistema de Control de Vacunación” (SCV), desarrollado para la Facultad de Medicina de la
+Universidad Nacional de La Plata.
 
 ## 1.1. Propósito
 > Esta sección define el propósito del documento de especificación de requisitos
