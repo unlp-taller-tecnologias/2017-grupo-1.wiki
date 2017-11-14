@@ -1,6 +1,6 @@
 Bienvenido a la Wiki del Proyecto
 
 
- - [Plantilla SRS](plantilla-srs)
+ - [SRS](SRS)
  - [Plantilla Casos de Uso](plantilla-casos-de-uso)
  - [Mockups](Mockups)
