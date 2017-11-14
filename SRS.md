@@ -153,87 +153,64 @@ requerimientos antes indicados para garantizar una ejecución correcta del siste
 
 - **[RQF-008]** - [El sistema debe permitir a un administrador la adición de vacunas con los siguientes datos: nombre completo de vacuna, abreviatura, dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter obligatorio en relación al calendario de vacunación.]
 
-- **[RQF-009]** - [El sistema debe permitir a un administrador la modificación de vacunas de alguno de los siguientes datos: nombre completo de vacuna, abreviatura,dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter
-obligatorio en relación al calendario de vacunación.
-[RQF-010] - El sistema debe permitir a un administrador o coordinador marcar
-una vacuna cómo perteneciente al calendario nacional de vacunación
-[RQF-011] - El sistema debe permitir a un administrador dar de baja vacunas de
-manera lógica.
-[RQF-012] - El sistema debe permitir a un administrador ver el listado de las
-vacunas existentes en el sistema. Se mostrarán el nombre completo junto con su
-abreviatura. Todas las vacunas se mostrarán en 1 página.
-[RQF-013] - El sistema debe permitir a un administrador o coordinador el alta de
-enfermedades, ingresando: nombre, abreviatura, descripción.
-[RQF-014] - El sistema debe permitir a un administrador listar las enfermedades
-existentes en el sistema, mostrando: nombre, abreviatura, descripción. Se mostrarán
-todas las enfermedades en 1 página.
+- **[RQF-009]** - [El sistema debe permitir a un administrador la modificación de vacunas de alguno de los siguientes datos: nombre completo de vacuna, abreviatura,dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter obligatorio en relación al calendario de vacunación.]
 
-[RQF-015] - El sistema debe permitir a un administrador o coordinador modificar
-alguno de los siguientes datos de una enfermedad:nombre, abreviatura, descripción.
-[RQF-016] - El sistema debe permitir a un administrador o coordinador eliminar
-una enfermedad.
-[RQF-017] - El sistema debe permitir a un coordinador asignar una enfermedad a
-un usuario visitante.
-[RQF-018] - El sistema debe permitir a un coordinador o administrador asociar
-una enfermedad a una vacuna.
-[RQF-019] - El sistema debe permitir a un coordinador registrar el estado de
-vacunación de un usuario visitante mediante un formulario que permita registrar los
-siguientes campos de cada vacuna cargada en el sistema: dosis (en caso de
-corresponder), completa/incompleta, fecha de vencimiento (en caso de corresponder) y
-una observación (opcional).
+- **[RQF-010]** - [El sistema debe permitir a un administrador o coordinador marcar una vacuna cómo perteneciente al calendario nacional de vacunación]
 
-De cada usuario debe permitir registrar si cumple o no cumple con el
-calendario de vacunación y asociar un comentario público y/o uno privado (opcionales).
-[RQF-020] - El sistema debe permitir a un coordinador editar el registro
-completado en el [RQF-018]
-[RQF-021] - El sistema debe permitir a un administrador o coordinador listar
-todos los usuarios visitantes en el sistema. Se mostrará paginado con 20 usuarios
-visitantes por página. Los datos que se mostrarán son: dni, nombre, cumple/no cumple el
-régimen de vacunación obligatorio. Los mismos estarán en orden alfabético ascendente
-según su apellido.
-[RQF-022] - El sistema debe permitir a un administrador o coordinador filtrar los
-visitantes según su dni o apellido. Los datos que se mostrarán son: dni, nombre, email,
-cumple/no cumple.
+- **[RQF-011]** - [El sistema debe permitir a un administrador dar de baja vacunas de manera lógica.]
 
-[RQF-023] - El sistema debe permitir a los visitantes ver el resultado actual de la
-validación de sus vacunas, junto con los comentarios públicos asociados a dicho
-resultado.
-[RQF-024] - El sistema debe mostrar al perfil visitante los resultados de la
-validación del régimen de vacunación dados por el médico con los siguientes datos:
-Listado de: nombre de vacuna y si cumple o no. Al final se mostrará la observación
-pública asociada.
-[RQF-025] - El sistema debe permitir a un administrador o coordinador generar
-un reporte con aquellos usuarios visitantes que hayan cumplido el régimen de
-vacunación obligatoria con los siguientes datos:número de ficha, número de documento,
-nombre, apellido, municipio y provincia de procedencia, fecha de vencimiento de 2
-vacunas ingresadas como parámetro del reporte (Por ejemplo, “Doble Bacteriana” y
-“Hepatitis B”). El orden de los datos debe ser por número de ficha, y debe permitirse la
-opción de ordenarlos tanto por municipio como por provincia de procedencia.
-[RQF-026] - El sistema debe ofrecer la posibilidad de exportar el listado
-anteriormente mencionado en el requerimiento [RQF-024] a un documento en formato
-PDF.
-[RQF-027] - El sistema debe permitir a un administrador o coordinador la
-posibilidad de mostrar a través de un gráfico de barras alguno de los siguientes datos:
- La cantidad de usuarios visitantes que cumplen con el calendario de
+- **[RQF-012]** - [El sistema debe permitir a un administrador ver el listado de las vacunas existentes en el sistema. Se mostrarán el nombre completo junto con su abreviatura. Todas las vacunas se mostrarán en 1 página.]
+
+- **[RQF-013]** - [El sistema debe permitir a un administrador o coordinador el alta de enfermedades, ingresando: nombre, abreviatura, descripción.]
+
+- **[RQF-014]** - [El sistema debe permitir a un administrador listar las enfermedades existentes en el sistema, mostrando: nombre, abreviatura, descripción. Se mostrarán todas las enfermedades en 1 página.]
+
+- **[RQF-015]** - [El sistema debe permitir a un administrador o coordinador modificar alguno de los siguientes datos de una enfermedad:nombre, abreviatura, descripción.]
+
+- **[RQF-016]** - [El sistema debe permitir a un administrador o coordinador eliminar una enfermedad.]
+
+- **[RQF-017]** - [El sistema debe permitir a un coordinador asignar una enfermedad a un usuario visitante.]
+
+- **[RQF-018]** - [El sistema debe permitir a un coordinador o administrador asociar una enfermedad a una vacuna.]
+
+- **[RQF-019]** - [El sistema debe permitir a un coordinador registrar el estado de vacunación de un usuario visitante mediante un formulario que permita registrar los siguientes campos de cada vacuna cargada en el sistema: dosis (en caso de
+corresponder), completa/incompleta, fecha de vencimiento (en caso de corresponder) y una observación (opcional). De cada usuario debe permitir registrar si cumple o no cumple con el calendario de vacunación y asociar un comentario público y/o uno privado (opcionales).]
+
+- **[RQF-020]** - [El sistema debe permitir a un coordinador editar el registro completado en el [RQF-018]]
+
+- **[RQF-021]** - [El sistema debe permitir a un administrador o coordinador listar todos los usuarios visitantes en el sistema. Se mostrará paginado con 20 usuarios visitantes por página. Los datos que se mostrarán son: dni, nombre, cumple/no cumple el régimen de vacunación obligatorio. Los mismos estarán en orden alfabético ascendente
+según su apellido.]
+
+- **[RQF-022]** - [El sistema debe permitir a un administrador o coordinador filtrar los visitantes según su dni o apellido. Los datos que se mostrarán son: dni, nombre, email, cumple/no cumple.]
+
+- **[RQF-023]** - [El sistema debe permitir a los visitantes ver el resultado actual de la validación de sus vacunas, junto con los comentarios públicos asociados a dicho resultado.]
+
+- **[RQF-024]** - [El sistema debe mostrar al perfil visitante los resultados de la validación del régimen de vacunación dados por el médico con los siguientes datos: Listado de: nombre de vacuna y si cumple o no. Al final se mostrará la observación pública asociada.]
+
+- **[RQF-025]** - [El sistema debe permitir a un administrador o coordinador generar un reporte con aquellos usuarios visitantes que hayan cumplido el régimen de vacunación obligatoria con los siguientes datos:número de ficha, número de documento, nombre, apellido, municipio y provincia de procedencia, fecha de vencimiento de 2 vacunas ingresadas como parámetro del reporte (Por ejemplo, “Doble Bacteriana” y “Hepatitis B”). El orden de los datos debe ser por número de ficha, y debe permitirse la opción de ordenarlos tanto por municipio como por provincia de procedencia.]
+
+- **[RQF-026]** - [El sistema debe ofrecer la posibilidad de exportar el listado anteriormente mencionado en el requerimiento [RQF-024] a un documento en formato PDF.]
+
+- **[RQF-027]** - [El sistema debe permitir a un administrador o coordinador la posibilidad de mostrar a través de un gráfico de barras alguno de los siguientes datos:
+ - La cantidad de usuarios visitantes que cumplen con el calendario de
 vacunación completo y los que tiene el calendario incompleto.
- La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
+ - La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
 de dosis de una o mas vacunas ingresadas como parámetro (Por ejemplo, quienes
 recibieron 2 dosis de la vacuna “Triple Viral”)
 Los datos se agruparán en rangos de 5 años partiendo de los 15 años hasta 64
-años y el último rango de las personas mayores a 64 años.
-[RQF-028] - El sistema debe permitir a un administrador dar de alta a un
-administrador con los siguientes datos: nombre de usuario y contraseña.
+años y el último rango de las personas mayores a 64 años.]
 
-[RQF-029] - El sistema debe permitir a un administrador modificar alguno de los
-datos descriptos en [RQF-028]
-[RQF-030] - El sistema debe permitir a un administrador dar de baja a un
-administrador
-[RQF-031] - El sistema debe permitir a un administrador dar de alta a un
-coordinador con los siguientes datos: nombre de usuario y contraseña
-[RQF-032] - El sistema debe permitir a un administrador modificar alguno de los
-datos descriptos en [RQF-031]
-[RQF-033] - El sistema debe permitir a un administrador dar de baja a un
-coordinador.
+- **[RQF-028]** - [El sistema debe permitir a un administrador dar de alta a un administrador con los siguientes datos: nombre de usuario y contraseña.]
+
+- **[RQF-029]** - [El sistema debe permitir a un administrador modificar alguno de los datos descriptos en [RQF-028]]
+
+- **[RQF-030]** - [El sistema debe permitir a un administrador dar de baja a un administrador]
+
+- **[RQF-031]** - [El sistema debe permitir a un administrador dar de alta a un coordinador con los siguientes datos: nombre de usuario y contraseña]
+
+- **[RQF-032]** - [El sistema debe permitir a un administrador modificar alguno de los datos descriptos en [RQF-031]]
+
+- **[RQF-033]** - [El sistema debe permitir a un administrador dar de baja a un coordinador.]
 
 ## 3.2. Requisitos no funcionales
 > Esta sección contiene el listado de los requisitos no funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQN-``` y un valor numérico incremental.
