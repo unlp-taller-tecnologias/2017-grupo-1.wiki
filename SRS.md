@@ -194,14 +194,14 @@ según su apellido.]
 - **[RQF-027]** - [El sistema debe permitir a un administrador o coordinador la posibilidad de mostrar a través de un gráfico de barras alguno de los siguientes datos:
 
 
-    La cantidad de usuarios visitantes que cumplen con el calendario de
+    - La cantidad de usuarios visitantes que cumplen con el calendario de
 vacunación completo y los que tiene el calendario incompleto.
 
-    La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
+    - La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
 de dosis de una o mas vacunas ingresadas como parámetro (Por ejemplo, quienes
 recibieron 2 dosis de la vacuna “Triple Viral”)
 
-     Los datos se agruparán en rangos de 5 años partiendo de los 15 años hasta 64
+     - Los datos se agruparán en rangos de 5 años partiendo de los 15 años hasta 64
 años y el último rango de las personas mayores a 64 años.]
 
 - **[RQF-028]** - [El sistema debe permitir a un administrador dar de alta a un administrador con los siguientes datos: nombre de usuario y contraseña.]
