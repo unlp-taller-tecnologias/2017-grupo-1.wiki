@@ -131,42 +131,29 @@ requerimientos antes indicados para garantizar una ejecución correcta del siste
 # 3. Requisitos específicos
 
 ## 3.1. Requisitos funcionales
-[RQF-001] - El sistema debe permitir la carga de los usuarios visitantes desde un
-archivo excel con los siguientes datos: Nro de ficha, nombre, apellido, fecha de
-nacimiento, tipo de documento, número de documento, email, fecha de inscripción,
-localidad, código postal, partido, provincia y país. En caso de existir en el sistema, este no
-debe ser cargado. Al finalizar la carga se mostraran los usuarios visitantes no cargados (si
-existe alguno) y la cantidad de usuarios cargados exitosamente.
-[RQF-002] - El sistema debe permitir a un administrador dar de alta a un usuario
-visitante con la siguiente información: nombre, apellido, fecha de nacimiento, tipo de
-documento, número de documento, e-mail, fecha de inscripción, localidad, código postal,
-partido, provincia, país, legajo (opcional), comentario (opcional). En caso de existir, este
-no debe ser cargado y debe informar de la existencia del usuario visitante.
-[RQF-003] - El sistema debe permitir a un administrador modificar alguno de los
-siguientes datos de un usuario visitante: nombre, apellido, fecha de nacimiento, tipo de
-documento, número de documento, e-mail, fecha de inscripción, localidad, código postal,
-partido, provincia, país, legajo (opcional), comentario (opcional).
-[RQF-004] - El sistema debe permitir a un administrador eliminar lógicamente un
-usuario visitante.
-[RQF-005] - El sistema debe permitir a un administrador o coordinador ver el
-detalle de un visitante donde se mostrarán los siguientes campos: Nro de ficha, nombre,
-apellido, fecha de nacimiento, tipo de documento, número de documento, email, fecha
-de inscripción, localidad, código postal, partido, provincia, país, legajo (opcional) y
-comentario (opcional).
-También se mostrará el registro de vacunación del usuario con el comentario
-público asociado y también se mostrará el comentario privado para el perfil coordinador.
+ - **[RQN-001]** - [El sistema debe permitir la carga de los usuarios visitantes desde un archivo excel con los siguientes datos: Nro de ficha, nombre, apellido, fecha de nacimiento, tipo de documento, número de documento, email, fecha descripción, localidad, código postal, partido, provincia y país. En caso de existir en el sistema, este no debe ser 
+ cargado. Al finalizar la carga se mostraran los usuarios visitantes no cargados (si existe alguno) y la cantidad de 
+ usuarios cargados exitosa mente.]
 
-[RQF-006] - El sistema debe permitir iniciar sesión con usuario y contraseña para
-los perfiles administrador y coordinador. Iniciar sesión con dni y fecha de nacimiento
-para los visitantes.
-[RQF-007] - El sistema debe permitir cerrar sesión.
-[RQF-008] - El sistema debe permitir a un administrador la adición de vacunas
-con los siguientes datos: nombre completo de vacuna, abreviatura, dosis requeridas, si se
-requiere registrar su vencimiento, si es considerada de carácter obligatorio en relación al
-calendario de vacunación.
-[RQF-009] - El sistema debe permitir a un administrador la modificación de
-vacunas de alguno de los siguientes datos: nombre completo de vacuna, abreviatura,
-dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter
+- **[RQF-002]** - [El sistema debe permitir a un administrador dar de alta a un usuario visitante con la siguiente información: nombre, apellido, fecha de nacimiento, tipo de documento, número de documento, e-mail, fecha de inscripción, 
+ localidad, código postal, partido, provincia, país, legajo (opcional), comentario (opcional). En caso de existir, este no 
+ debe ser cargado y debe informar de la existencia del usuario visitante.]
+
+- **[RQF-003]** - [El sistema debe permitir a un administrador modificar alguno de los siguientes datos de un usuario visitante: nombre, apellido, fecha de nacimiento, tipo de documento, número de documento, e-mail, fecha de inscripción, localidad, código postal, partido, provincia, país, legajo (opcional), comentario (opcional).]
+
+- **[RQF-004]** - [El sistema debe permitir a un administrador eliminar lógicamente un usuario visitante.]
+
+- **[RQF-005]** - [El sistema debe permitir a un administrador o coordinador ver el detalle de un visitante donde se 
+ ostrarán los siguientes campos: Nro de ficha, nombre, apellido, fecha de nacimiento, tipo de documento, número de 
+ documento, email, fecha de inscripción, localidad, código postal, partido, provincia, país, legajo (opcional) y comentario (opcional). También se mostrará el registro de vacunación del usuario con el comentario público asociado y también se mostrará el comentario privado para el perfil coordinador.]
+
+- **[RQF-006]** - [El sistema debe permitir iniciar sesión con usuario y contraseña para los perfiles administrador y coordinador. Iniciar sesión con dni y fecha de nacimiento para los visitantes.]
+
+- **[RQF-007]** - [El sistema debe permitir cerrar sesión.]
+
+- **[RQF-008]** - [El sistema debe permitir a un administrador la adición de vacunas con los siguientes datos: nombre completo de vacuna, abreviatura, dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter obligatorio en relación al calendario de vacunación.]
+
+- **[RQF-009]** - [El sistema debe permitir a un administrador la modificación de vacunas de alguno de los siguientes datos: nombre completo de vacuna, abreviatura,dosis requeridas, si se requiere registrar su vencimiento, si es considerada de carácter
 obligatorio en relación al calendario de vacunación.
 [RQF-010] - El sistema debe permitir a un administrador o coordinador marcar
 una vacuna cómo perteneciente al calendario nacional de vacunación
