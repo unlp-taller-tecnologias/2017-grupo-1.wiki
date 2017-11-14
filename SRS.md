@@ -192,9 +192,9 @@ según su apellido.]
 - **[RQF-026]** - [El sistema debe ofrecer la posibilidad de exportar el listado anteriormente mencionado en el requerimiento [RQF-024] a un documento en formato PDF.]
 
 - **[RQF-027]** - [El sistema debe permitir a un administrador o coordinador la posibilidad de mostrar a través de un gráfico de barras alguno de los siguientes datos:
- - La cantidad de usuarios visitantes que cumplen con el calendario de
+ -- La cantidad de usuarios visitantes que cumplen con el calendario de
 vacunación completo y los que tiene el calendario incompleto.
- - La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
+ -- La cantidad de usuarios visitantes que hayan recibido una cantidad especifica
 de dosis de una o mas vacunas ingresadas como parámetro (Por ejemplo, quienes
 recibieron 2 dosis de la vacuna “Triple Viral”)
 Los datos se agruparán en rangos de 5 años partiendo de los 15 años hasta 64
