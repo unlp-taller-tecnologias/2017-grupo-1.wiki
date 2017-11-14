@@ -1,6 +1,6 @@
 Listado de usuarios visitantes
 
-![](https://image.ibb.co/fbP9Hb/Index.png)
+![](https://image.ibb.co/dMPbDG/index.png)
 
 Alta de vacuna
 
