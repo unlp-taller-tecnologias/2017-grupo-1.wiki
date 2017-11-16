@@ -97,3 +97,9 @@ NA
 ## Observaciones
 
 NA
+
+### CU-004 - Mostrar registro de vacunacion
+
+## Descripcíon
+
+Este caso de uso, m
