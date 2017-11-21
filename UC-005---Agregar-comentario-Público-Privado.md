@@ -1,4 +1,4 @@
-### UC-004 - Agregar comentario Público/Privado
+### UC-005 - Agregar comentario Público/Privado
 
 ### Descripcion
 
