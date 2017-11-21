@@ -1,8 +1,7 @@
 - [Listado de usuarios visitantes](Listado-de-usuarios-visitantes)
-
-Alta de vacuna
-
-![](https://image.ibb.co/cF7Mxb/Alta.jpg)
+- [Listado de vacunas](Listado-de-vacunas)
+- [Alta (vacuna)](Alta)
+- [Modificar (vacuna)](Modificar)
 
 Listado de vacunas
 
