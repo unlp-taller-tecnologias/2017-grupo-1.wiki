@@ -1,1 +1,1 @@
-[Plantilla] - (plantilla-casos-de-uso)
+[Plantilla]-(plantilla-casos-de-uso)
