@@ -1,4 +1,4 @@
-### CU-004 - Mostrar registro de vacunacion para el usuario visitante
+### CU-006 - Mostrar registro de vacunacion para el usuario visitante
 
 ## Descripcíon
 
