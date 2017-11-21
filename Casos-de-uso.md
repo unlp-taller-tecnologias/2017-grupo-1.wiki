@@ -1,1 +1,5 @@
  - [Plantilla](plantilla-casos-de-uso)
+ - [UC 001](UC-001---Registro-de-vacunación)
+ - [UC 002](UC-002---Modificar-registro-de-vacunación)
+ - [UC 003](UC-003---Agregar-comentario-Público-Privado)
+ - [UC 004](CU-004---Mostrar-registro-de-vacunacion-para-el-usuario-visitante)
