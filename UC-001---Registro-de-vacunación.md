@@ -14,7 +14,7 @@ Este caso de uso permite mostrar en pantalla la información completa de las vac
 
 1. El sistema muestra todas las vacunas conocidas por el Sistema hasta el momento con los campos vacíos para ser completados por el usuario coordinador. La lista se encuentra agrupada por vacunas obligatorias y opcionales.
 2. El actor coordinador completa el formulario de cada vacuna ingresando dosis recibidas (en caso de corresponder), fecha de vencimiento (en caso de corresponder) y selecciona completa/incompleta para cada una con un comentario opcional.
-3. El actor coordinador selecciona si el usuario visitante cumple o no con el calendario nacional de vacunación e ingresa un comentario público y/o privado opcional
+3. El actor coordinador selecciona si el usuario visitante cumple o no con el calendario nacional de vacunación
 4. El sistema informa que los datos se guardaron exitosamente.
 
 ### Postcondiciones
