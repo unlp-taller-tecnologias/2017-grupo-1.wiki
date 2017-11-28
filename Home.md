@@ -5,4 +5,4 @@ Bienvenido a la Wiki del Proyecto
  - [Casos de Uso](Casos-de-uso)
  - [Mockups](Mockups)
  - [Diagrama Entidad Relacion](Diagrama-Entidad---Relacion)
- - [Diagrama de Clases](Diagrama-Entidad---Relacion)
+ - [Diagrama de Clases](Diagrama de Clases V 0.1)
