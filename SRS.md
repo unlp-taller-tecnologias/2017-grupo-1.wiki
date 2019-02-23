@@ -1,5 +1,5 @@
 # Especificación de requisitos de software
-**Proyecto: NOMBRE+DEL+PROYECTO**
+**Proyecto: Sistema de Control de Vacunacion**
 
 # 1. Introducción
 Este documento es una Especificación de Requerimientos Software (ERS) del
