@@ -1,6 +1,3 @@
-> Este es un párrafo de ayuda para guiar en la confección del documento de especificación de requerimientos.
-El documento finalizado no debería contener ninguno de los párrafos de ayuda.
-
 # Especificación de requisitos de software
 **Proyecto: NOMBRE+DEL+PROYECTO**
 
